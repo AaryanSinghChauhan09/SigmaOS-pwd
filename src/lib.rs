@@ -1,9 +1,8 @@
-//! basenc-family — base32/base64/basenc encode/decode.
+//! pwd — print the full filename of the current working directory.
 //!
-//! Faithful port of GNU coreutils 9.4 `src/basenc.c` plus the gnulib
-//! `lib/base32.c` and `lib/base64.c` encode/decode-context engines.
-//! One engine serves all three programs; `BaseKind` selects the
-//! alphabet/codec exactly like the C `BASE_TYPE` compile-time switch.
+//! Faithful port of GNU coreutils 9.4 `src/pwd.c`: logical ($PWD)
+//! and physical getcwd paths, the robust_getcwd walk-up fallback,
+//! and getopt_long("LP") option handling.
 
 use std::os::unix::ffi::OsStrExt;
 
@@ -15,7 +14,7 @@ fn progname() -> Vec<u8> {
     std::env::args_os()
         .next()
         .map(|a| a.as_os_str().as_bytes().to_vec())
-        .unwrap_or_else(|| b"basenc".to_vec())
+        .unwrap_or_else(|| b"pwd".to_vec())
 }
 
 fn progname_str() -> String {
