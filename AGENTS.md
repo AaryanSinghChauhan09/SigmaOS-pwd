@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - pwd(1)-compatible print working directory
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-pwd-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
