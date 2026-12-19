@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pwd-maintenance
-description: Maintain SigmaOS-pwd (system): pwd(1)-compatible print working directory
+description: "Maintain SigmaOS-pwd (system): pwd(1)-compatible print working directory"
 ---
 
 # SigmaOS-pwd Maintenance & Parity Skill
